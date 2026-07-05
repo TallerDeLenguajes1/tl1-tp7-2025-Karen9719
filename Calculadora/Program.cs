@@ -44,4 +44,4 @@ double operaciones(double opcion)
             break;
     }
     return miCalculadora.Resultado;
-}
+} 
